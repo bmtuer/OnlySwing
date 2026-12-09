@@ -2,10 +2,12 @@
 ## AllowLoadGameType: camelot
 ## Title: OnlySwing
 ## Notes: Shows WoW: Forever's native swing timers only for the attack you're actually using.
-## Author: Bryan
+## Author: Fluxist
 ## Version: @project-version@
 ## Category: Combat
 ## IconTexture: Interface\AddOns\OnlySwing\icon
 ## SavedVariables: OnlySwingDB
+## X-Curse-Project-ID: 1864049
+## X-Wago-ID: EGPa9jN1
 
 OnlySwing.lua

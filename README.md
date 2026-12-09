@@ -35,14 +35,6 @@ Works alongside addons that recolor or skin the native bars (for example Swing Q
 
 Open an issue with the output of `/onlyswing status` and what you were doing.
 
-## Releasing (maintainer notes)
-
-Releases are built by the [BigWigs packager](https://github.com/BigWigsMods/packager). Push a tag like `v0.2.0` and the workflow uploads to GitHub Releases, plus CurseForge and Wago once these are set:
-
-1. Create the CurseForge and Wago projects, then add to `OnlySwing.toc`:
-   `## X-Curse-Project-ID: <id>` and `## X-Wago-ID: <id>`
-2. Add repo secrets `CF_API_KEY` and `WAGO_API_TOKEN`.
-
 ## License
 
 MIT
