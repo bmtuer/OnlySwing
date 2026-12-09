@@ -5,7 +5,7 @@
 ## Author: Bryan
 ## Version: @project-version@
 ## Category: Combat
-## IconTexture: Interface\Icons\Ability_MeleeDamage
+## IconTexture: Interface\AddOns\OnlySwing\icon
 ## SavedVariables: OnlySwingDB
 
 OnlySwing.lua

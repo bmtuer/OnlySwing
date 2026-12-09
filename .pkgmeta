@@ -3,3 +3,4 @@ package-as: OnlySwing
 ignore:
   - .github
   - README.md
+  - media
