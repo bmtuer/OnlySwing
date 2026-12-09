@@ -1,15 +1,15 @@
 # OnlySwing
 
-**WoW: Forever only.** Shows the game's built-in swing timer bars only for the attack you're actually using.
+Displays the game's native swing timer bars for only the attack you're using. **WoW: Forever only.** 
 
-| You're doing | Bars shown |
+| Character action | Bars visible |
 |---|---|
 | Melee auto-attack, two-hander or weapon + shield | Main hand |
 | Melee auto-attack, dual wielding | Main hand + Off hand |
-| Auto Shot or wand | Ranged |
+| Auto shot or wand | Ranged |
 | Not attacking, or out of combat | None |
 
-No new bars. OnlySwing controls the ones you already set up in Edit Mode, so they keep their position, size and style. While Edit Mode is open, all bars stay visible so you can move them.
+OnlySwing controls the native swing timer bars that are configured in Esc -> Edit Mode, so they keep their position, size and style. While Edit Mode is open, all bars stay visible so you can move them.
 
 ## Install
 
@@ -27,7 +27,7 @@ No new bars. OnlySwing controls the ones you already set up in Edit Mode, so the
 
 ## How it works
 
-OnlySwing only ever hides bars. It never shows a bar that the game wanted hidden, so the native visibility setting still applies on top. It tracks auto-attack (`PLAYER_ENTER_COMBAT` / `PLAYER_LEAVE_COMBAT`), auto-repeat (`START_AUTOREPEAT_SPELL` / `STOP_AUTOREPEAT_SPELL`), combat state, and whether your off-hand slot holds a weapon.
+It tracks auto-attack (`PLAYER_ENTER_COMBAT` / `PLAYER_LEAVE_COMBAT`), auto-repeat (`START_AUTOREPEAT_SPELL` / `STOP_AUTOREPEAT_SPELL`), combat state, and whether your off-hand slot holds a weapon.
 
 Works alongside addons that recolor or skin the native bars (for example Swing Queue or Shot Window).
 
